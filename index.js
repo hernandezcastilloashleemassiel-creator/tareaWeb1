@@ -21,9 +21,16 @@ function createTaskElement (task) {
 	h3Title.textContent = task.title;
 	const pDescription = document.createElement("p");
 	pDescription.textContent = task.description;
+	const smallDate = document.createElement("small");
+	const date = new Date().toLocaleDateString();
+
+	smallDate.textContent = date;
+smallDate.classList.add("task-date");
 
 	divTaskContent.appendChild(h3Title);
 	divTaskContent.appendChild(pDescription);
+	divTaskContent.appendChild(smallDate);
+
 
 	const divTaskAction = document.createElement("div");
 	divTaskAction.classList.add("task-actions");
@@ -50,6 +57,7 @@ function createTaskElement (task) {
 		task.title = newTitle;
 		task.description = newDescription;
 	}
+	
 });
 	divTaskAction.appendChild(editButton);
 	divTaskAction.appendChild(deleteButton);
