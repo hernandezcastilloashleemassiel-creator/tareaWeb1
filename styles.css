@@ -1,0 +1,140 @@
+:root {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	background: #f4f7fb;
+	color: #1d2636;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(135deg, #f43a3a, #eef2ff);
+	padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.main-container {
+	width: 420px;
+	background: #ffffff;
+	padding: 30px;
+	border-radius: 20px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+	border: 1px solid #e5e7eb;
+}
+
+/* TITULO */
+.main-container h1 {
+	font-size: 32px;
+	margin-bottom: 20px;
+	color: #111827;
+	text-align: center;
+}
+
+/* FORMULARIO */
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+/* INPUTS */
+input,
+textarea {
+	width: 100%;
+	padding: 14px;
+	border: 1px solid #d1d5db;
+	border-radius: 12px;
+	font-size: 15px;
+	outline: none;
+	transition: 0.3s ease;
+	background: #f9fafb;
+}
+
+input:focus,
+textarea:focus {
+	border-color: #e46354;
+	box-shadow: 0 0 0 4px rgba(228, 99, 84, 0.15);
+	background: white;
+}
+
+/* TEXTAREA */
+textarea {
+	min-height: 120px;
+	resize: none;
+}
+
+/* BOTON */
+button {
+	padding: 14px;
+	border: none;
+	border-radius: 12px;
+	background: #eb2525;
+	color: white;
+	font-size: 15px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: 0.3s ease;
+}
+
+button:hover {
+	background: #e65757;
+	transform: translateY(-2px);
+}
+
+/* LISTA */
+.task-list {
+	list-style: none;
+	margin-top: 25px;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+/* TARJETAS DE TAREAS */
+.task-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #f9fafb;
+	padding: 16px;
+	border-radius: 16px;
+	border: 1px solid #e5e7eb;
+	transition: 0.3s ease;
+}
+
+.task-item:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* TEXTO */
+.task-item .task-content h3 {
+	font-size: 17px;
+	margin-bottom: 4px;
+	color: #111827;
+}
+
+.task-item .task-content p {
+	color: #6b7280;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+/* BOTON ELIMINAR */
+.task-item button {
+	background: #ef4444;
+	padding: 10px 14px;
+	font-size: 14px;
+	border-radius: 10px;
+}
+
+.task-item button:hover {
+	background: #dc2626;
+}
